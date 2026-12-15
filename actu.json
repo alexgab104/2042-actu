@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-12",
+  "maj": "2026-12-15",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
@@ -39,7 +39,13 @@
       {
         "date": "2026-12-11",
         "titre": "49.3 engagé sur la première partie",
-        "detail": "Le gouvernement engage sa responsabilité. Deux motions de censure sont déposées le même jour.",
+        "detail": "Le gouvernement engage sa responsabilité. Les deux motions de censure (116 et 61 députés) sont rejetées le 14 décembre.",
+        "fait": true
+      },
+      {
+        "date": "2026-12-14",
+        "titre": "49.3 engagé sur la seconde partie",
+        "detail": "Deux nouvelles motions de censure sont déposées (118 et 61 députés). Le résultat du vote n'est pas encore publié.",
         "fait": true
       },
       {
@@ -78,6 +84,13 @@
     }
   },
   "breves": [
+    {
+      "date": "2026-12-14",
+      "titre": "Budget 2027 : deuxième 49.3",
+      "texte": "Les motions de censure visant la première partie ont été rejetées le 14 décembre. Le gouvernement a engagé sa responsabilité sur la seconde partie le même jour. Deux nouvelles motions sont déposées.",
+      "source": "Assemblée nationale, dossier législatif",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+    },
     {
       "date": "2026-12-11",
       "titre": "Budget 2027 : le 49.3 est engagé",
