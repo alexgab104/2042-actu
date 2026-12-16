@@ -1,1 +1,137 @@
-{"version":1,"maj":"2026-12-10","loi":{"titre":"Loi de finances pour 2027","statut":"projet","resume":"Le projet relève toutes les tranches du barème de 2,1 % (l'inflation prévue pour 2026). Les taux ne changent pas. Il s'appliquera à vos revenus 2026, déclarés au printemps 2027.","etapes":[{"date":"2026-10-01","titre":"Projet présenté en Conseil des ministres","detail":"Déposé à l'Assemblée nationale.","fait":true},{"date":"","titre":"Première lecture à l'Assemblée nationale","detail":"","fait":true},{"date":"2026-12-09","titre":"Adopté par le Sénat","detail":"188 voix contre 123.","fait":true},{"date":"2026-12-09","titre":"Échec de la commission mixte paritaire","detail":"Députés et sénateurs ne trouvent pas de texte commun.","fait":true},{"date":"2026-12-11","titre":"Nouvelle lecture à l'Assemblée nationale","detail":"Recours au 49.3 attendu.","fait":false},{"date":"","titre":"Lecture définitive","detail":"Visée vers le 18 ou 19 décembre.","fait":false},{"date":"","titre":"Conseil constitutionnel","detail":"S'il est saisi, il a en principe un mois pour se prononcer.","fait":false},{"date":"","titre":"Publication au Journal officiel","detail":"Les chiffres deviennent définitifs.","fait":false}],"parametres":{"annee":2026,"tranches":[11844,30200,86353,185737],"valeurs":{"qfHalf":1845,"decoteSingle":915,"decoteCouple":1513},"note":"Tranches, quotient familial et décote : chiffres du projet de loi. Les autres plafonds sont revalorisés comme la première tranche (estimation)."}},"breves":[{"date":"2026-12-10","titre":"Budget 2027 : le texte repart à l'Assemblée","texte":"Après l'échec de la commission mixte paritaire, le projet revient devant les députés. Le gouvernement devrait utiliser le 49.3. L'adoption définitive est visée vers le 18 ou 19 décembre.","source":"Assemblée nationale, dossier législatif","lien":"https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"},{"date":"2026-12-10","titre":"Et si la loi n'est pas votée à temps ?","texte":"Sans loi de finances promulguée au 31 décembre, une loi spéciale permet de continuer à percevoir l'impôt. La revalorisation du barème attend alors la loi votée plus tard, comme début 2025 et début 2026.","source":"Sénat, dossier législatif","lien":"https://www.senat.fr/dossier-legislatif/pjlf2027.html"},{"date":"2026-10-01","titre":"Barème relevé de 2,1 %","texte":"Première tranche à 11 % à partir de 11 844 € par part, tranche à 30 % à partir de 30 200 €, à 41 % à partir de 86 353 € et à 45 % au-delà de 185 737 €. La grille du prélèvement à la source est relevée dans les mêmes proportions.","source":"Assemblée nationale, projet de loi (article 2)","lien":"https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"},{"date":"2026-10-28","titre":"Quotient familial et décote revalorisés","texte":"L'avantage par demi-part passerait de 1 807 € à 1 845 €. La décote s'appliquerait sous 915 € d'impôt pour une personne seule et 1 513 € pour un couple.","source":"Assemblée nationale, dossier législatif","lien":"https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"},{"date":"2026-12-10","titre":"Encore en discussion","texte":"L'abattement de 10 % des retraités et la fiscalité des locations meublées (LMNP) dépendent du texte final et de la décision du Conseil constitutionnel. 2042 les mettra à jour dès la publication.","source":"Sénat, dossier législatif","lien":"https://www.senat.fr/dossier-legislatif/pjlf2027.html"}]}
+{
+  "version": 1,
+  "maj": "2026-12-15",
+  "loi": {
+    "titre": "Loi de finances pour 2027",
+    "statut": "projet",
+    "resume": "Le projet relève toutes les tranches du barème de 2,1 % (l'inflation prévue pour 2026). Les taux ne changent pas. Il s'appliquera à vos revenus 2026, déclarés au printemps 2027.",
+    "etapes": [
+      {
+        "date": "2026-10-01",
+        "titre": "Projet présenté en Conseil des ministres",
+        "detail": "Déposé à l'Assemblée nationale.",
+        "fait": true
+      },
+      {
+        "date": "",
+        "titre": "Première lecture à l'Assemblée nationale",
+        "detail": "",
+        "fait": true
+      },
+      {
+        "date": "2026-12-09",
+        "titre": "Adopté par le Sénat",
+        "detail": "188 voix contre 123.",
+        "fait": true
+      },
+      {
+        "date": "2026-12-09",
+        "titre": "Échec de la commission mixte paritaire",
+        "detail": "Députés et sénateurs ne trouvent pas de texte commun.",
+        "fait": true
+      },
+      {
+        "date": "2026-12-11",
+        "titre": "Nouvelle lecture à l'Assemblée nationale",
+        "detail": "Le débat en séance a eu lieu le 11 décembre. Le vote final dépend des motions de censure.",
+        "fait": false
+      },
+      {
+        "date": "2026-12-11",
+        "titre": "49.3 engagé sur la première partie",
+        "detail": "Le gouvernement engage sa responsabilité. Les deux motions de censure (116 et 61 députés) sont rejetées le 14 décembre.",
+        "fait": true
+      },
+      {
+        "date": "2026-12-14",
+        "titre": "49.3 engagé sur la seconde partie",
+        "detail": "Deux nouvelles motions de censure sont déposées (118 et 61 députés). Le résultat du vote n'est pas encore publié.",
+        "fait": true
+      },
+      {
+        "date": "",
+        "titre": "Lecture définitive",
+        "detail": "Visée vers le 18 ou 19 décembre.",
+        "fait": false
+      },
+      {
+        "date": "",
+        "titre": "Conseil constitutionnel",
+        "detail": "S'il est saisi, il a en principe un mois pour se prononcer.",
+        "fait": false
+      },
+      {
+        "date": "",
+        "titre": "Publication au Journal officiel",
+        "detail": "Les chiffres deviennent définitifs.",
+        "fait": false
+      }
+    ],
+    "parametres": {
+      "annee": 2026,
+      "tranches": [
+        11844,
+        30200,
+        86353,
+        185737
+      ],
+      "valeurs": {
+        "qfHalf": 1845,
+        "decoteSingle": 915,
+        "decoteCouple": 1513
+      },
+      "note": "Tranches, quotient familial et décote : chiffres du projet de loi. Les autres plafonds sont revalorisés comme la première tranche (estimation)."
+    }
+  },
+  "breves": [
+    {
+      "date": "2026-12-14",
+      "titre": "Budget 2027 : deuxième 49.3",
+      "texte": "Les motions de censure visant la première partie ont été rejetées le 14 décembre. Le gouvernement a engagé sa responsabilité sur la seconde partie le même jour. Deux nouvelles motions sont déposées.",
+      "source": "Assemblée nationale, dossier législatif",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+    },
+    {
+      "date": "2026-12-11",
+      "titre": "Budget 2027 : le 49.3 est engagé",
+      "texte": "Le gouvernement a engagé sa responsabilité à l'Assemblée sur la première partie du texte, le 11 décembre. Deux motions de censure ont été déposées. Leur issue n'est pas encore publiée.",
+      "source": "Assemblée nationale, dossier législatif",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Budget 2027 : le texte repart à l'Assemblée",
+      "texte": "Après l'échec de la commission mixte paritaire, le projet revient devant les députés. Le gouvernement devrait utiliser le 49.3. L'adoption définitive est visée vers le 18 ou 19 décembre.",
+      "source": "Assemblée nationale, dossier législatif",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Et si la loi n'est pas votée à temps ?",
+      "texte": "Sans loi de finances promulguée au 31 décembre, une loi spéciale permet de continuer à percevoir l'impôt. La revalorisation du barème attend alors la loi votée plus tard, comme début 2025 et début 2026.",
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
+    },
+    {
+      "date": "2026-10-01",
+      "titre": "Barème relevé de 2,1 %",
+      "texte": "Première tranche à 11 % à partir de 11 844 € par part, tranche à 30 % à partir de 30 200 €, à 41 % à partir de 86 353 € et à 45 % au-delà de 185 737 €. La grille du prélèvement à la source est relevée dans les mêmes proportions.",
+      "source": "Assemblée nationale, projet de loi (article 2)",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+    },
+    {
+      "date": "2026-10-28",
+      "titre": "Quotient familial et décote revalorisés",
+      "texte": "L'avantage par demi-part passerait de 1 807 € à 1 845 €. La décote s'appliquerait sous 915 € d'impôt pour une personne seule et 1 513 € pour un couple.",
+      "source": "Assemblée nationale, dossier législatif",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Encore en discussion",
+      "texte": "L'abattement de 10 % des retraités et la fiscalité des locations meublées (LMNP) dépendent du texte final et de la décision du Conseil constitutionnel. 2042 les mettra à jour dès la publication.",
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
+    }
+  ]
+}
