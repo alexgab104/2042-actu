@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-15",
+  "maj": "2026-12-17",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
@@ -31,10 +31,10 @@
         "fait": true
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-16",
         "titre": "Nouvelle lecture à l'Assemblée nationale",
-        "detail": "Le débat en séance a eu lieu le 11 décembre. Le vote final dépend des motions de censure.",
-        "fait": false
+        "detail": "Le texte est considéré comme adopté le 16 décembre, après le 49.3 sur les deux parties.",
+        "fait": true
       },
       {
         "date": "2026-12-11",
@@ -45,13 +45,19 @@
       {
         "date": "2026-12-14",
         "titre": "49.3 engagé sur la seconde partie",
-        "detail": "Deux nouvelles motions de censure sont déposées (118 et 61 députés). Le résultat du vote n'est pas encore publié.",
+        "detail": "Deux motions de censure (118 et 61 députés) sont déposées. Le texte est ensuite considéré comme adopté le 16 décembre.",
+        "fait": true
+      },
+      {
+        "date": "2026-12-16",
+        "titre": "Nouvelle lecture au Sénat",
+        "detail": "Le Sénat rejette le texte par une question préalable.",
         "fait": true
       },
       {
         "date": "",
         "titre": "Lecture définitive",
-        "detail": "Visée vers le 18 ou 19 décembre.",
+        "detail": "Transmis à l'Assemblée le 16 décembre. Le vote est visé vers le 18 ou 19 décembre.",
         "fait": false
       },
       {
@@ -84,6 +90,13 @@
     }
   },
   "breves": [
+    {
+      "date": "2026-12-16",
+      "titre": "Budget 2027 : le Sénat rejette, place à la lecture définitive",
+      "texte": "Le 16 décembre, le texte est considéré comme adopté en nouvelle lecture à l'Assemblée. Le Sénat l'a rejeté le même jour. Il revient à l'Assemblée pour la lecture définitive, dernière étape avant un éventuel passage devant le Conseil constitutionnel.",
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
+    },
     {
       "date": "2026-12-14",
       "titre": "Budget 2027 : deuxième 49.3",
