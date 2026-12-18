@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-17",
+  "maj": "2026-12-18",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
@@ -55,9 +55,15 @@
         "fait": true
       },
       {
+        "date": "2026-12-16",
+        "titre": "49.3 engagé sur la lecture définitive",
+        "detail": "Le gouvernement engage sa responsabilité sur le vote en lecture définitive. Deux motions de censure sont déposées.",
+        "fait": true
+      },
+      {
         "date": "",
         "titre": "Lecture définitive",
-        "detail": "Transmis à l'Assemblée le 16 décembre. Le vote est visé vers le 18 ou 19 décembre.",
+        "detail": "Le 49.3 est engagé le 16 décembre. Deux motions de censure (116 et 61 députés) sont déposées. Séance publique prévue le 18 décembre.",
         "fait": false
       },
       {
@@ -90,6 +96,13 @@
     }
   },
   "breves": [
+    {
+      "date": "2026-12-16",
+      "titre": "Budget 2027 : dernier 49.3 avant l'adoption définitive",
+      "texte": "Le gouvernement a engagé sa responsabilité sur la lecture définitive le 16 décembre. Deux motions de censure ont été déposées, par 116 et 61 députés. Leur issue n'est pas encore publiée. La séance est prévue le 18 décembre.",
+      "source": "Assemblée nationale, dossier législatif",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+    },
     {
       "date": "2026-12-16",
       "titre": "Budget 2027 : le Sénat rejette, place à la lecture définitive",
@@ -138,13 +151,6 @@
       "texte": "L'avantage par demi-part passerait de 1 807 € à 1 845 €. La décote s'appliquerait sous 915 € d'impôt pour une personne seule et 1 513 € pour un couple.",
       "source": "Assemblée nationale, dossier législatif",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
-    },
-    {
-      "date": "2026-12-10",
-      "titre": "Encore en discussion",
-      "texte": "L'abattement de 10 % des retraités et la fiscalité des locations meublées (LMNP) dépendent du texte final et de la décision du Conseil constitutionnel. 2042 les mettra à jour dès la publication.",
-      "source": "Sénat, dossier législatif",
-      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     }
   ]
 }
