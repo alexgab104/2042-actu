@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-18",
+  "maj": "2026-12-19",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
@@ -61,15 +61,15 @@
         "fait": true
       },
       {
-        "date": "",
+        "date": "2026-12-18",
         "titre": "Lecture définitive",
-        "detail": "Le 49.3 est engagé le 16 décembre. Deux motions de censure (116 et 61 députés) sont déposées. Séance publique prévue le 18 décembre.",
-        "fait": false
+        "detail": "Le texte est considéré comme adopté définitivement par l'Assemblée le 18 décembre, après le 49.3.",
+        "fait": true
       },
       {
         "date": "",
         "titre": "Conseil constitutionnel",
-        "detail": "S'il est saisi, il a en principe un mois pour se prononcer.",
+        "detail": "Saisine possible. Aucune saisine ni décision n'est publiée à ce jour. Il a en principe un mois pour se prononcer.",
         "fait": false
       },
       {
@@ -96,6 +96,13 @@
     }
   },
   "breves": [
+    {
+      "date": "2026-12-18",
+      "titre": "Budget 2027 : adoption définitive",
+      "texte": "Le 18 décembre, l'Assemblée a définitivement adopté la loi de finances pour 2027. Elle peut encore être soumise au Conseil constitutionnel. Les chiffres deviennent définitifs à la publication au Journal officiel.",
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
+    },
     {
       "date": "2026-12-16",
       "titre": "Budget 2027 : dernier 49.3 avant l'adoption définitive",
@@ -143,13 +150,6 @@
       "titre": "Barème relevé de 2,1 %",
       "texte": "Première tranche à 11 % à partir de 11 844 € par part, tranche à 30 % à partir de 30 200 €, à 41 % à partir de 86 353 € et à 45 % au-delà de 185 737 €. La grille du prélèvement à la source est relevée dans les mêmes proportions.",
       "source": "Assemblée nationale, projet de loi (article 2)",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
-    },
-    {
-      "date": "2026-10-28",
-      "titre": "Quotient familial et décote revalorisés",
-      "texte": "L'avantage par demi-part passerait de 1 807 € à 1 845 €. La décote s'appliquerait sous 915 € d'impôt pour une personne seule et 1 513 € pour un couple.",
-      "source": "Assemblée nationale, dossier législatif",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
     }
   ]
