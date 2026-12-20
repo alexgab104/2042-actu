@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-19",
+  "maj": "2026-12-20",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
@@ -57,7 +57,7 @@
       {
         "date": "2026-12-16",
         "titre": "49.3 engagé sur la lecture définitive",
-        "detail": "Le gouvernement engage sa responsabilité sur le vote en lecture définitive. Deux motions de censure sont déposées.",
+        "detail": "Le gouvernement engage sa responsabilité sur le vote en lecture définitive. Deux motions de censure (116 et 61 députés) sont déposées, puis rejetées le 18 décembre.",
         "fait": true
       },
       {
@@ -106,7 +106,7 @@
     {
       "date": "2026-12-16",
       "titre": "Budget 2027 : dernier 49.3 avant l'adoption définitive",
-      "texte": "Le gouvernement a engagé sa responsabilité sur la lecture définitive le 16 décembre. Deux motions de censure ont été déposées, par 116 et 61 députés. Leur issue n'est pas encore publiée. La séance est prévue le 18 décembre.",
+      "texte": "Le gouvernement a engagé sa responsabilité sur la lecture définitive le 16 décembre. Deux motions de censure ont été déposées, par 116 et 61 députés. Elles ont été rejetées le 18 décembre, jour du vote.",
       "source": "Assemblée nationale, dossier législatif",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
     },
