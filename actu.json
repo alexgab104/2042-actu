@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-17",
+  "maj": "2026-12-21",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
@@ -55,21 +55,21 @@
         "fait": true
       },
       {
-        "date": "",
+        "date": "2026-12-18",
         "titre": "Lecture définitive",
-        "detail": "Transmis à l'Assemblée le 16 décembre. Le vote est visé vers le 18 ou 19 décembre.",
-        "fait": false
+        "detail": "Le gouvernement engage le 49.3. Les deux motions de censure (116 et 61 députés) sont rejetées le 18 décembre. Le texte est considéré comme adopté définitivement.",
+        "fait": true
       },
       {
         "date": "",
         "titre": "Conseil constitutionnel",
-        "detail": "S'il est saisi, il a en principe un mois pour se prononcer.",
+        "detail": "Aucune saisine publiée au 21 décembre. S'il est saisi, il a en principe un mois pour se prononcer.",
         "fait": false
       },
       {
         "date": "",
         "titre": "Publication au Journal officiel",
-        "detail": "Les chiffres deviennent définitifs.",
+        "detail": "Attendue avant le 31 décembre. Les chiffres deviennent alors définitifs.",
         "fait": false
       }
     ],
@@ -90,6 +90,13 @@
     }
   },
   "breves": [
+    {
+      "date": "2026-12-18",
+      "titre": "Budget 2027 : adopté définitivement",
+      "texte": "Le 18 décembre, les motions de censure sont rejetées et le texte est considéré comme adopté en lecture définitive à l'Assemblée. Il peut encore être transmis au Conseil constitutionnel, puis promulgué et publié au Journal officiel.",
+      "source": "Assemblée nationale, dossier législatif",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+    },
     {
       "date": "2026-12-16",
       "titre": "Budget 2027 : le Sénat rejette, place à la lecture définitive",
@@ -138,13 +145,6 @@
       "texte": "L'avantage par demi-part passerait de 1 807 € à 1 845 €. La décote s'appliquerait sous 915 € d'impôt pour une personne seule et 1 513 € pour un couple.",
       "source": "Assemblée nationale, dossier législatif",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
-    },
-    {
-      "date": "2026-12-10",
-      "titre": "Encore en discussion",
-      "texte": "L'abattement de 10 % des retraités et la fiscalité des locations meublées (LMNP) dépendent du texte final et de la décision du Conseil constitutionnel. 2042 les mettra à jour dès la publication.",
-      "source": "Sénat, dossier législatif",
-      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     }
   ]
 }
