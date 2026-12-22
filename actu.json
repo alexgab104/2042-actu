@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-20",
+  "maj": "2026-12-22",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
@@ -67,9 +67,15 @@
         "fait": true
       },
       {
+        "date": "2026-12-21",
+        "titre": "Saisine du Conseil constitutionnel",
+        "detail": "Le Conseil est saisi le 21 décembre par le Premier ministre, des députés et des sénateurs. Il a en principe un mois pour se prononcer. Aucune décision n'est publiée à ce jour.",
+        "fait": true
+      },
+      {
         "date": "",
-        "titre": "Conseil constitutionnel",
-        "detail": "Saisine possible. Aucune saisine ni décision n'est publiée à ce jour. Il a en principe un mois pour se prononcer.",
+        "titre": "Décision du Conseil constitutionnel",
+        "detail": "Attendue d'ici fin janvier au plus tard. Une décision avant le 31 décembre est possible.",
         "fait": false
       },
       {
@@ -96,6 +102,13 @@
     }
   },
   "breves": [
+    {
+      "date": "2026-12-21",
+      "titre": "Budget 2027 : le Conseil constitutionnel est saisi",
+      "texte": "Le Premier ministre, des députés et des sénateurs ont saisi le Conseil constitutionnel le 21 décembre. La loi ne peut pas être promulguée avant sa décision. Sans promulgation au 31 décembre, une loi spéciale prendra le relais.",
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
+    },
     {
       "date": "2026-12-18",
       "titre": "Budget 2027 : adoption définitive",
@@ -144,13 +157,6 @@
       "texte": "Sans loi de finances promulguée au 31 décembre, une loi spéciale permet de continuer à percevoir l'impôt. La revalorisation du barème attend alors la loi votée plus tard, comme début 2025 et début 2026.",
       "source": "Sénat, dossier législatif",
       "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
-    },
-    {
-      "date": "2026-10-01",
-      "titre": "Barème relevé de 2,1 %",
-      "texte": "Première tranche à 11 % à partir de 11 844 € par part, tranche à 30 % à partir de 30 200 €, à 41 % à partir de 86 353 € et à 45 % au-delà de 185 737 €. La grille du prélèvement à la source est relevée dans les mêmes proportions.",
-      "source": "Assemblée nationale, projet de loi (article 2)",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
     }
   ]
 }
