@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-17",
+  "maj": "2026-12-24",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
@@ -55,15 +55,21 @@
         "fait": true
       },
       {
-        "date": "",
+        "date": "2026-12-18",
         "titre": "Lecture définitive",
-        "detail": "Transmis à l'Assemblée le 16 décembre. Le vote est visé vers le 18 ou 19 décembre.",
-        "fait": false
+        "detail": "Le texte est considéré comme adopté le 18 décembre, après le rejet des motions de censure.",
+        "fait": true
+      },
+      {
+        "date": "2026-12-21",
+        "titre": "Saisine du Conseil constitutionnel",
+        "detail": "Des députés, des sénateurs et le Premier ministre saisissent le Conseil. Une nouvelle saisine de députés suit le 23 décembre.",
+        "fait": true
       },
       {
         "date": "",
         "titre": "Conseil constitutionnel",
-        "detail": "S'il est saisi, il a en principe un mois pour se prononcer.",
+        "detail": "Il a en principe un mois pour se prononcer. La décision est attendue avant la fin de l'année.",
         "fait": false
       },
       {
@@ -90,6 +96,13 @@
     }
   },
   "breves": [
+    {
+      "date": "2026-12-24",
+      "titre": "Budget 2027 : adopté, le Conseil constitutionnel est saisi",
+      "texte": "Le texte est considéré comme définitivement adopté le 18 décembre. Le Conseil constitutionnel a été saisi à partir du 21 décembre. Sa décision, puis la promulgation, doivent encore intervenir. Les chiffres du barème restent ceux du projet.",
+      "source": "Assemblée nationale, dossier législatif",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+    },
     {
       "date": "2026-12-16",
       "titre": "Budget 2027 : le Sénat rejette, place à la lecture définitive",
@@ -138,13 +151,6 @@
       "texte": "L'avantage par demi-part passerait de 1 807 € à 1 845 €. La décote s'appliquerait sous 915 € d'impôt pour une personne seule et 1 513 € pour un couple.",
       "source": "Assemblée nationale, dossier législatif",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
-    },
-    {
-      "date": "2026-12-10",
-      "titre": "Encore en discussion",
-      "texte": "L'abattement de 10 % des retraités et la fiscalité des locations meublées (LMNP) dépendent du texte final et de la décision du Conseil constitutionnel. 2042 les mettra à jour dès la publication.",
-      "source": "Sénat, dossier législatif",
-      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     }
   ]
 }
