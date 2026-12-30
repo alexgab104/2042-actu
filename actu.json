@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "maj": "2026-12-25",
+  "maj": "2026-12-30",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
-    "resume": "Le projet relève toutes les tranches du barème de 2,1 % (l'inflation prévue pour 2026). Les taux ne changent pas. Il s'appliquera à vos revenus 2026, déclarés au printemps 2027.",
+    "resume": "La loi adoptée le 18 décembre relève toutes les tranches du barème de 2,2 %. Les taux ne changent pas. Elle s'appliquera à vos revenus 2026, déclarés au printemps 2027, après la décision du Conseil constitutionnel et la publication au Journal officiel.",
     "etapes": [
       {
         "date": "2026-10-01",
@@ -88,31 +88,43 @@
     "parametres": {
       "annee": 2026,
       "tranches": [
-        11844,
-        30200,
-        86353,
-        185737
+        11855,
+        30230,
+        86438,
+        185919
       ],
       "valeurs": {
-        "qfHalf": 1845,
+        "qfHalf": 1847,
+        "qfParentIsole": 4356,
+        "qfCaseL": 1103,
         "decoteSingle": 915,
-        "decoteCouple": 1513
+        "decoteCouple": 1513,
+        "complementInvalidite": 1841,
+        "complementVeuf": 2055,
+        "abattRattache": 7006
       },
-      "note": "Tranches, quotient familial et décote : chiffres du projet de loi. Les autres plafonds sont revalorisés comme la première tranche (estimation)."
+      "note": "Tranches, quotient familial et décote : chiffres du texte adopté le 18 décembre, pas encore publié au Journal officiel. Les autres plafonds sont estimés. Pas encore pris en compte : le plafond de 1 000 € prévu pour l'abattement de 10 % des retraités et la fin de la réduction pour frais de scolarité."
     }
   },
   "breves": [
     {
+      "date": "2026-12-30",
+      "titre": "Barème 2027 : +2,2 % dans le texte adopté",
+      "texte": "Les tranches passent à 11 855 €, 30 230 €, 86 438 € et 185 919 €, au lieu de +2,1 % dans le projet initial. La demi-part est plafonnée à 1 847 €. La décote ne change pas par rapport au projet. Chiffres définitifs après publication au Journal officiel.",
+      "source": "Sénat, texte n° 283 (article 2)",
+      "lien": "https://www.senat.fr/leg/pjl26-283.html"
+    },
+    {
       "date": "2026-12-21",
       "titre": "Budget 2027 : le Conseil constitutionnel est saisi",
-      "texte": "Le Premier ministre, des députés et des sénateurs ont saisi le Conseil constitutionnel à partir du 21 décembre. Une nouvelle saisine de députés a suivi le 23 décembre. La loi ne peut pas être promulguée avant sa décision. Sans promulgation au 31 décembre, une loi spéciale prendra le relais.",
-      "source": "Assemblée nationale, dossier législatif",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+      "texte": "Le Premier ministre, des députés et des sénateurs ont saisi le Conseil constitutionnel à partir du 21 décembre. La loi ne peut pas être promulguée avant sa décision. Il a en principe un mois pour se prononcer.",
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     },
     {
       "date": "2026-12-18",
       "titre": "Budget 2027 : adoption définitive",
-      "texte": "Le 18 décembre, l'Assemblée a définitivement adopté la loi de finances pour 2027. Elle peut encore être soumise au Conseil constitutionnel. Les chiffres deviennent définitifs à la publication au Journal officiel.",
+      "texte": "Le 18 décembre, l'Assemblée a définitivement adopté la loi de finances pour 2027. Les chiffres deviennent définitifs à la publication au Journal officiel.",
       "source": "Sénat, dossier législatif",
       "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     },
@@ -120,8 +132,8 @@
       "date": "2026-12-16",
       "titre": "Budget 2027 : dernier 49.3 avant l'adoption définitive",
       "texte": "Le gouvernement a engagé sa responsabilité sur la lecture définitive le 16 décembre. Deux motions de censure ont été déposées, par 116 et 61 députés. Elles ont été rejetées le 18 décembre, jour du vote.",
-      "source": "Assemblée nationale, dossier législatif",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     },
     {
       "date": "2026-12-16",
@@ -134,22 +146,15 @@
       "date": "2026-12-14",
       "titre": "Budget 2027 : deuxième 49.3",
       "texte": "Les motions de censure visant la première partie ont été rejetées le 14 décembre. Le gouvernement a engagé sa responsabilité sur la seconde partie le même jour. Deux nouvelles motions sont déposées.",
-      "source": "Assemblée nationale, dossier législatif",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     },
     {
       "date": "2026-12-11",
       "titre": "Budget 2027 : le 49.3 est engagé",
       "texte": "Le gouvernement a engagé sa responsabilité à l'Assemblée sur la première partie du texte, le 11 décembre. Deux motions de censure ont été déposées. Leur issue n'est pas encore publiée.",
-      "source": "Assemblée nationale, dossier législatif",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
-    },
-    {
-      "date": "2026-12-10",
-      "titre": "Budget 2027 : le texte repart à l'Assemblée",
-      "texte": "Après l'échec de la commission mixte paritaire, le projet revient devant les députés. Le gouvernement devrait utiliser le 49.3. L'adoption définitive est visée vers le 18 ou 19 décembre.",
-      "source": "Assemblée nationale, dossier législatif",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027"
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     },
     {
       "date": "2026-12-10",
