@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "maj": "2026-12-30",
+  "maj": "2026-12-31",
   "loi": {
     "titre": "Loi de finances pour 2027",
     "statut": "projet",
-    "resume": "La loi adoptée le 18 décembre relève toutes les tranches du barème de 2,2 %. Les taux ne changent pas. Elle s'appliquera à vos revenus 2026, déclarés au printemps 2027, après la décision du Conseil constitutionnel et la publication au Journal officiel.",
+    "resume": "La loi adoptée le 18 décembre relève toutes les tranches du barème de 2,2 %. Les taux ne changent pas. Le Conseil constitutionnel a rendu sa décision le 30 décembre et n'a pas censuré ces chiffres. Elle s'appliquera à vos revenus 2026, déclarés au printemps 2027, après la promulgation et la publication au Journal officiel.",
     "etapes": [
       {
         "date": "2026-10-01",
@@ -69,19 +69,19 @@
       {
         "date": "2026-12-21",
         "titre": "Saisine du Conseil constitutionnel",
-        "detail": "Le Conseil est saisi à partir du 21 décembre par le Premier ministre, des députés et des sénateurs. Une autre saisine de députés est enregistrée le 23 décembre. Il a en principe un mois pour se prononcer. Aucune décision n'est publiée à ce jour.",
+        "detail": "Le Conseil est saisi à partir du 21 décembre par le Premier ministre, des députés et des sénateurs. Une autre saisine de députés est enregistrée le 23 décembre.",
+        "fait": true
+      },
+      {
+        "date": "2026-12-30",
+        "titre": "Décision du Conseil constitutionnel",
+        "detail": "Décision n° 2026-919 DC : la loi est validée pour l'essentiel. Huit dispositions sont censurées, aucune ne touche le barème, le quotient familial, la décote, l'abattement des retraités ni l'impôt sur le revenu des particuliers.",
         "fait": true
       },
       {
         "date": "",
-        "titre": "Décision du Conseil constitutionnel",
-        "detail": "Attendue d'ici fin janvier au plus tard. Une décision avant le 31 décembre est possible.",
-        "fait": false
-      },
-      {
-        "date": "",
         "titre": "Publication au Journal officiel",
-        "detail": "Les chiffres deviennent définitifs.",
+        "detail": "Après la promulgation. Les chiffres deviennent définitifs. Pas encore publiée à ce jour.",
         "fait": false
       }
     ],
@@ -103,10 +103,17 @@
         "complementVeuf": 2055,
         "abattRattache": 7006
       },
-      "note": "Tranches, quotient familial et décote : chiffres du texte adopté le 18 décembre, pas encore publié au Journal officiel. Les autres plafonds sont estimés. Pas encore pris en compte : le plafond de 1 000 € prévu pour l'abattement de 10 % des retraités et la fin de la réduction pour frais de scolarité."
+      "note": "Tranches, quotient familial et décote : chiffres du texte adopté le 18 décembre, validés par le Conseil constitutionnel le 30 décembre, pas encore publiés au Journal officiel. Les autres plafonds sont estimés. Pas encore pris en compte : le plafond de 1 000 € prévu pour l'abattement de 10 % des retraités (validé par le Conseil) et la fin de la réduction pour frais de scolarité."
     }
   },
   "breves": [
+    {
+      "date": "2026-12-30",
+      "titre": "Budget 2027 : le Conseil constitutionnel valide l'essentiel",
+      "texte": "Le 30 décembre, le Conseil constitutionnel a validé l'essentiel de la loi de finances. Il censure huit dispositions, dont aucune ne concerne le barème de l'impôt sur le revenu. Le plafond de 1 000 € de l'abattement des retraités est jugé conforme. La promulgation et la publication au Journal officiel restent à venir.",
+      "source": "Conseil constitutionnel, décision n° 2026-919 DC",
+      "lien": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
+    },
     {
       "date": "2026-12-30",
       "titre": "Barème 2027 : +2,2 % dans le texte adopté",
@@ -153,13 +160,6 @@
       "date": "2026-12-11",
       "titre": "Budget 2027 : le 49.3 est engagé",
       "texte": "Le gouvernement a engagé sa responsabilité à l'Assemblée sur la première partie du texte, le 11 décembre. Deux motions de censure ont été déposées. Leur issue n'est pas encore publiée.",
-      "source": "Sénat, dossier législatif",
-      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
-    },
-    {
-      "date": "2026-12-10",
-      "titre": "Et si la loi n'est pas votée à temps ?",
-      "texte": "Sans loi de finances promulguée au 31 décembre, une loi spéciale permet de continuer à percevoir l'impôt. La revalorisation du barème attend alors la loi votée plus tard, comme début 2025 et début 2026.",
       "source": "Sénat, dossier législatif",
       "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     }
