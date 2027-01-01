@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "maj": "2026-12-31",
+  "maj": "2027-01-01",
   "loi": {
-    "titre": "Loi de finances pour 2027",
-    "statut": "projet",
-    "resume": "La loi adoptée le 18 décembre relève toutes les tranches du barème de 2,2 %. Les taux ne changent pas. Le Conseil constitutionnel a rendu sa décision le 30 décembre et n'a pas censuré ces chiffres. Elle s'appliquera à vos revenus 2026, déclarés au printemps 2027, après la promulgation et la publication au Journal officiel.",
+    "titre": "Loi de finances pour 2027 (loi n° 2026-1330)",
+    "statut": "officiel",
+    "resume": "La loi de finances pour 2027 relève toutes les tranches du barème de 2,2 %. Les taux ne changent pas. Elle a été promulguée le 30 décembre 2026 et publiée au Journal officiel le 31 décembre. Elle s'applique à vos revenus 2026, déclarés au printemps 2027.",
     "etapes": [
       {
         "date": "2026-10-01",
@@ -69,20 +69,20 @@
       {
         "date": "2026-12-21",
         "titre": "Saisine du Conseil constitutionnel",
-        "detail": "Le Conseil est saisi à partir du 21 décembre par le Premier ministre, des députés et des sénateurs. Une autre saisine de députés est enregistrée le 23 décembre.",
-        "fait": true
-      },
-      {
-        "date": "2026-12-30",
-        "titre": "Décision du Conseil constitutionnel",
         "detail": "Décision n° 2026-919 DC : la loi est validée pour l'essentiel. Huit dispositions sont censurées, aucune ne touche le barème, le quotient familial, la décote, l'abattement des retraités ni l'impôt sur le revenu des particuliers.",
         "fait": true
       },
       {
-        "date": "",
+        "date": "2026-12-30",
+        "titre": "Promulgation",
+        "detail": "Loi n° 2026-1330 du 30 décembre 2026.",
+        "fait": true
+      },
+      {
+        "date": "2026-12-31",
         "titre": "Publication au Journal officiel",
-        "detail": "Après la promulgation. Les chiffres deviennent définitifs. Pas encore publiée à ce jour.",
-        "fait": false
+        "detail": "Publiée au n° 305 du Journal officiel du 31 décembre 2026. Les chiffres sont définitifs.",
+        "fait": true
       }
     ],
     "parametres": {
@@ -103,10 +103,17 @@
         "complementVeuf": 2055,
         "abattRattache": 7006
       },
-      "note": "Tranches, quotient familial et décote : chiffres du texte adopté le 18 décembre, validés par le Conseil constitutionnel le 30 décembre, pas encore publiés au Journal officiel. Les autres plafonds sont estimés. Pas encore pris en compte : le plafond de 1 000 € prévu pour l'abattement de 10 % des retraités (validé par le Conseil) et la fin de la réduction pour frais de scolarité."
+      "note": "Tranches, quotient familial, décote et plafonds : chiffres de la loi publiée au Journal officiel du 31 décembre 2026. Pas encore pris en compte : le plafond de 1 000 € prévu pour l'abattement de 10 % des retraités (validé par le Conseil constitutionnel) et la fin de la réduction pour frais de scolarité."
     }
   },
   "breves": [
+    {
+      "date": "2027-01-01",
+      "titre": "Budget 2027 : la loi est publiée au Journal officiel",
+      "texte": "La loi de finances pour 2027 (n° 2026-1330) a été promulguée le 30 décembre et publiée au Journal officiel le 31 décembre. Le barème de l'impôt sur le revenu est relevé de 2,2 %. Les chiffres de l'application sont désormais définitifs.",
+      "source": "Sénat, dossier législatif",
+      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
+    },
     {
       "date": "2026-12-30",
       "titre": "Budget 2027 : le Conseil constitutionnel valide l'essentiel",
@@ -153,13 +160,6 @@
       "date": "2026-12-14",
       "titre": "Budget 2027 : deuxième 49.3",
       "texte": "Les motions de censure visant la première partie ont été rejetées le 14 décembre. Le gouvernement a engagé sa responsabilité sur la seconde partie le même jour. Deux nouvelles motions sont déposées.",
-      "source": "Sénat, dossier législatif",
-      "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
-    },
-    {
-      "date": "2026-12-11",
-      "titre": "Budget 2027 : le 49.3 est engagé",
-      "texte": "Le gouvernement a engagé sa responsabilité à l'Assemblée sur la première partie du texte, le 11 décembre. Deux motions de censure ont été déposées. Leur issue n'est pas encore publiée.",
       "source": "Sénat, dossier législatif",
       "lien": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
     }
